@@ -1,0 +1,107 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "builtin",
+    "source": "nixos",
+    "position": "left",
+    "color": {
+      "1": "#A50062",
+      "2": "#D461A6",
+      "3": "#FFFFFF",
+      "4": "#FF9B55",
+      "5": "#D62900",
+      "6": "#A50062",
+      "7": "#D461A6",
+      "8": "#FF9B55",
+      "9": "#D62900"
+    }
+  },
+  "display": {
+    "showErrors": true,
+    "separator": "  ",
+    "color": {
+      "keys": "#D461A6",
+      "title": "#FF9B55",
+      "output": "#F4E9EF",
+      "separator": "#A50062"
+    },
+    "bar": {
+      "width": 10,
+      "char": {
+        "elapsed": "#",
+        "total": "-"
+      },
+      "border": {
+        "left": "[",
+        "right": "]"
+      },
+      "color": {
+        "elapsed": "#D461A6",
+        "total": "#65515F"
+      }
+    }
+  },
+  "modules": [
+    {
+      "type": "title",
+      "format": "{user-name-colored}{at-symbol-colored}{host-name-colored}"
+    },
+    "separator",
+    {
+      "type": "os",
+      "key": "OS",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel",
+      "format": "{release}"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime",
+      "format": "{formatted}"
+    },
+    {
+      "type": "shell",
+      "key": "Shell",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "display",
+      "key": "Displays",
+      "format": "{name} {width}x{height}@{refresh-rate}Hz"
+    },
+    {
+      "type": "wm",
+      "key": "Compositor",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "format": "{name} ({cores-logical} threads)"
+    },
+    {
+      "type": "cpuusage",
+      "key": "CPU Load",
+      "format": "{avg-bar} {avg}"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU",
+      "format": "{name} {core-usage-bar} {core-usage-num}"
+    },
+    {
+      "type": "memory",
+      "key": "RAM",
+      "format": "{percentage-bar} {used} / {total} ({percentage})"
+    },
+    {
+      "type": "disk",
+      "key": "Storage",
+      "folders": ["/"],
+      "format": "{size-percentage-bar} {size-used} / {size-total} ({size-percentage})"
+    }
+  ]
+}

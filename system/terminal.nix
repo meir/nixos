@@ -60,6 +60,7 @@ with lib;
 
   nix-fs.files = {
     ".cache/oh-my-zsh/completions/_cdl".source = "${pkgs.cdl}/shared/.oh-my-zsh/completions/_cdl";
+    ".config/fastfetch/config.jsonc".source = ../config/fastfetch/config.jsonc;
     ".config/starship.toml".text = ''
       format = ' (blue)$directory(green)‣ '
       add_newline = false
